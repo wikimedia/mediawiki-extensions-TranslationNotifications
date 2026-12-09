@@ -5,5 +5,8 @@
 		]
 	},
 	"translationnotifications-languages": "ಭಾಷೆಗಳು",
-	"translationnotifications-lang": "ಭಾಷೆ #$1"
+	"translationnotifications-lang": "ಭಾಷೆ #$1",
+	"translationnotifications-cmethod-email": "ಇ-ಅಂಚೆ",
+	"translationnotifications-priority-medium": "ಮಧ್ಯಮ",
+	"translationnotifications-log-alllanguages": "ಎಲ್ಲಾ ಭಾಷೆಗಳು"
 }
