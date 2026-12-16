@@ -12,5 +12,5 @@ $( () => {
 	}
 
 	toggle();
-	$checkbox.change( toggle );
+	$checkbox.on( 'change', toggle );
 } );

@@ -1,10 +1,12 @@
 {
 	"root": true,
-	"env": {
-		"jquery": true
-	},
 	"extends": [
 		"wikimedia/client",
+		"wikimedia/jquery",
 		"wikimedia/mediawiki"
-	]
+	],
+	"rules": {
+		"no-jquery/no-global-selector": "warn",
+		"no-jquery/no-sizzle": "warn"
+	}
 }

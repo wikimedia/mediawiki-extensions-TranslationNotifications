@@ -67,7 +67,7 @@
 		);
 
 		new mw.Api().parse( fullText.text().replace( /\n{3,}/g, '\n\n' ) )
-			.done( ( parsedNotification ) => {
+			.then( ( parsedNotification ) => {
 				$( '#' + previewId )
 					.html( parsedNotification )
 					.show();
@@ -177,5 +177,5 @@
 		}
 	}
 
-	$( document ).ready( setup );
+	$( setup );
 }( jQuery, mw ) );
