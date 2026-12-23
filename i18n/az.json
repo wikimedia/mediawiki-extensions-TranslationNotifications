@@ -32,5 +32,18 @@
 	"translationnotifications-submit": "Parametrləri yeniləyin",
 	"translationnotifications-unsubscribe": "Abunəlikdən çıx",
 	"translationnotifications-signup-success": "Tərcümə bildiriş nizamlamalarınız yadda saxlanıldı.",
-	"notifytranslators": "Tərcüməçiləri xəbərdar et"
+	"notifytranslators": "Tərcüməçiləri xəbərdar et",
+	"translationnotifications-submit-ok": "Bildirişlər növbəyə əlavə edilib və arxa planda işləyən tapşırıq vasitəsilə göndərilir. Xətalar və tamamlanma mesajı üçün [[Special:Log/notifytranslators|tərcümə bildirişləri jurnalını]] yoxlayın.",
+	"translationnotifications-send-notification-button": "Tərcüməçilərə bildiriş göndər",
+	"translationnotifications-preview-notification-button": "Bildirişi yoxla",
+	"translationnotifications-deadline-label": "Bu bildirişdə göstərilməli olan son tarix:",
+	"translationnotifications-deadline-help-message": "Bu gündən tez olmayan bir tarix seçin",
+	"translationnotifications-languages-to-notify-label": "Seçilmiş dillər/istisnalar:",
+	"translationnotifications-languages-to-notify-label-help-message": "Bütün dillərin tərcüməçilərinə bildiriş göndərmək üçün boş buraxın",
+	"translationnotifications-requested-languages-label": "Tələb olunan dillər:",
+	"translationnotifications-languages-to-notify": "Seçilmiş dillər:",
+	"translationnotifications-languages-to-not-notify": "Seçilmiş istisnalar:",
+	"translationnotifications-languages-to-notify-all-label": "Bütün dillər",
+	"translationnotifications-languages-to-notify-only-selected-label": "Yalnız seçilmiş dillər",
+	"translationnotifications-languages-to-notify-all-except-label": "Bu istisna olmaqla bütün dillər"
 }
