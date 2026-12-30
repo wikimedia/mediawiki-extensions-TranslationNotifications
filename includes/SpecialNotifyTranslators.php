@@ -6,6 +6,7 @@ namespace MediaWiki\Extension\TranslationNotifications;
 use LogicException;
 use MediaWiki\Exception\ErrorPageError;
 use MediaWiki\Extension\Translate\MessageGroupProcessing\MessageGroups;
+use MediaWiki\Extension\Translate\MessageGroups\WikiPageMessageGroup;
 use MediaWiki\Extension\Translate\PageTranslation\TranslatablePage;
 use MediaWiki\Extension\TranslationNotifications\Jobs\TranslationNotificationsSubmitJob;
 use MediaWiki\Extension\TranslationNotifications\Utilities\LanguageSet;
@@ -16,7 +17,6 @@ use MediaWiki\Language\LanguageNameUtils;
 use MediaWiki\SpecialPage\FormSpecialPage;
 use MediaWiki\Status\Status;
 use MediaWiki\Title\Title;
-use WikiPageMessageGroup;
 
 /**
  * Form for translation managers to send a notification
